@@ -1,6 +1,6 @@
 # RexxMiller a k a zidanrxa
 
-# EXXMILLER // Live Coding & Algorithmic Sound
+# REXXMILLER // Live Coding & Algorithmic Sound
 
 Audio-visual live coder based in Indonesia, exploring algorithmic rhythms, browser-based live synthesis, and real-time visuals.
 
